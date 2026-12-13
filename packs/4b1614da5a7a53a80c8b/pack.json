@@ -1,0 +1,16 @@
+{
+  "name": "XD",
+  "mrpack_url": "https://github.com/poteletubbie2245games-droid/kirox-modpacks/releases/download/pack-4b1614da5a7a53a80c8b-v1/modpack-v1.mrpack",
+  "icon": "11401aa8fc96aedf3595cc16664f1a04f2659862e51f0129bca2b4e75b3acece",
+  "version": 1,
+  "mc": "1.20.1",
+  "loader": "forge",
+  "loader_version": "47.4.3",
+  "mrpack": "modpack-v1.mrpack",
+  "mrpack_sha256": "9359f67e4737e696318918c20df02a8720d3e1e03ea4ea9d41da38ee582b4f41",
+  "mrpack_size": 62829597,
+  "soft": [
+    "options.txt",
+    "servers.dat"
+  ]
+}
