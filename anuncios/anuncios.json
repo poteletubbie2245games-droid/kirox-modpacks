@@ -1,11 +1,3 @@
 {
-  "anuncios": [
-    {
-      "id": "a424b6b1e379",
-      "autor": "Po",
-      "color": "#e11d2e",
-      "mensaje": "Kirox Es Gay",
-      "ts": 1797206780
-    }
-  ]
+  "anuncios": []
 }
