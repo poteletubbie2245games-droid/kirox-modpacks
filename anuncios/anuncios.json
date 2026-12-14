@@ -1,3 +1,11 @@
 {
-  "anuncios": []
+  "anuncios": [
+    {
+      "id": "34dc49dfa94f",
+      "autor": "Po",
+      "color": "#3fd36b",
+      "mensaje": "Te quiero",
+      "ts": 1797206590
+    }
+  ]
 }
