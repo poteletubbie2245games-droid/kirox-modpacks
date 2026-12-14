@@ -1,14 +1,14 @@
 {
-  "version": "1.7",
-  "notes": "Cupcake Clicker Update",
+  "version": "1.7.1",
+  "notes": "Cupcake Fix",
   "exe": {
-    "url": "https://github.com/poteletubbie2245games-droid/kirox-modpacks/releases/download/launcher-v1.7/KiroxStudio.exe",
-    "sha256": "92dcba9c7d456e806b370e424389f69b194377c50170a080faaa62a7567e7c65",
-    "size": 18983830
+    "url": "https://github.com/poteletubbie2245games-droid/kirox-modpacks/releases/download/launcher-v1.7.1/KiroxStudio.exe",
+    "sha256": "f2238ec588f65f6c9fe5e92eacbd90ada026f63a057cedfe50f537dc9af52ce7",
+    "size": 18985405
   },
   "py": {
-    "url": "https://github.com/poteletubbie2245games-droid/kirox-modpacks/releases/download/launcher-v1.7/launcher_rojo.py",
-    "sha256": "87d7b4e04c085ebb1c784ecf8fa6bd1fdfb3096080f3e404f3d6b4e632435f08",
-    "size": 887910
+    "url": "https://github.com/poteletubbie2245games-droid/kirox-modpacks/releases/download/launcher-v1.7.1/launcher_rojo.py",
+    "sha256": "874e65377f9ad16788856f544d590b4f45a23638673799539a29aadf558e64a2",
+    "size": 888123
   }
 }
