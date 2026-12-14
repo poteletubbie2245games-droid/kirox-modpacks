@@ -1,14 +1,14 @@
 {
-  "version": "1.01",
-  "notes": "Te muestra el juego en discord (version de prueba)",
+  "version": "1.02",
+  "notes": "Trae la actualizacion de discord",
   "exe": {
-    "url": "https://github.com/poteletubbie2245games-droid/kirox-modpacks/releases/download/launcher-v1.01/KiroxStudio.exe",
-    "sha256": "019ac6ef8fb6acee27649b708f847fd4283a05ba5490f17d4289c694e289bbf9",
-    "size": 18966715
+    "url": "https://github.com/poteletubbie2245games-droid/kirox-modpacks/releases/download/launcher-v1.02/KiroxStudio.exe",
+    "sha256": "7b14c52b6d022772f7319f04f41a6b7992612e4ddad2e43fe354f9334b2a95b5",
+    "size": 18966795
   },
   "py": {
-    "url": "https://github.com/poteletubbie2245games-droid/kirox-modpacks/releases/download/launcher-v1.01/launcher_rojo.py",
-    "sha256": "789c8958ebc2ce6e273df386b5d22ddcefc112ac6fccf09e2101d9138e4184f2",
-    "size": 862815
+    "url": "https://github.com/poteletubbie2245games-droid/kirox-modpacks/releases/download/launcher-v1.02/launcher_rojo.py",
+    "sha256": "7a1962668e582f8f5d9f2d05eb1dc4500c04da3b18637817300faa9f45d89ce0",
+    "size": 862834
   }
 }
