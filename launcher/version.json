@@ -1,14 +1,14 @@
 {
-  "version": "1.7.3",
-  "notes": "El juego de las damas, un fix y el juego de Ajedres",
+  "version": "1.7.4",
+  "notes": "Mejoras en el Air Hockey y Añadido del pool",
   "exe": {
-    "url": "https://github.com/poteletubbie2245games-droid/kirox-modpacks/releases/download/launcher-v1.7.3/KiroxStudio.exe",
-    "sha256": "44587030360092088af43dfaeb074308bfd8041cbd3b760d98850b792b31e67a",
-    "size": 19083088
+    "url": "https://github.com/poteletubbie2245games-droid/kirox-modpacks/releases/download/launcher-v1.7.4/KiroxStudio.exe",
+    "sha256": "d9369038d40c9928bc8cf9b29123e15c859da4a3a10656b3382d87080cf9a9d1",
+    "size": 19121991
   },
   "py": {
-    "url": "https://github.com/poteletubbie2245games-droid/kirox-modpacks/releases/download/launcher-v1.7.3/launcher_rojo.py",
-    "sha256": "4b38beb76dc5056c4f10e1c604de723b27e10cda014077472ba42cac3be3b209",
-    "size": 1027396
+    "url": "https://github.com/poteletubbie2245games-droid/kirox-modpacks/releases/download/launcher-v1.7.4/launcher_rojo.py",
+    "sha256": "af37c030c5292f352ac8da68ae6b2f69973c0065ff6a266d178795b0999f23d1",
+    "size": 1079435
   }
 }
