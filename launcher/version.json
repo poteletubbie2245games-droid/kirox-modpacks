@@ -1,14 +1,14 @@
 {
-  "version": "1.7.1",
-  "notes": "Cupcake Fix",
+  "version": "1.7.2",
+  "notes": "No me acuerdo chat xd",
   "exe": {
-    "url": "https://github.com/poteletubbie2245games-droid/kirox-modpacks/releases/download/launcher-v1.7.1/KiroxStudio.exe",
-    "sha256": "f2238ec588f65f6c9fe5e92eacbd90ada026f63a057cedfe50f537dc9af52ce7",
-    "size": 18985405
+    "url": "https://github.com/poteletubbie2245games-droid/kirox-modpacks/releases/download/launcher-v1.7.2/KiroxStudio.exe",
+    "sha256": "d6304f5a3e3fb325aa83c9098c714a6df7ae95fe4bad50a8e533952bda2b9075",
+    "size": 19015599
   },
   "py": {
-    "url": "https://github.com/poteletubbie2245games-droid/kirox-modpacks/releases/download/launcher-v1.7.1/launcher_rojo.py",
-    "sha256": "874e65377f9ad16788856f544d590b4f45a23638673799539a29aadf558e64a2",
-    "size": 888123
+    "url": "https://github.com/poteletubbie2245games-droid/kirox-modpacks/releases/download/launcher-v1.7.2/launcher_rojo.py",
+    "sha256": "301ac4a79bcb370179ab15ae4028997201151966c2b5f80f5b93bbed2477fd40",
+    "size": 936091
   }
 }
