@@ -1,14 +1,14 @@
 {
-  "version": "1.7.5",
-  "notes": "Actualizacion de optimizacion y pulicion",
+  "version": "1.7.6",
+  "notes": "hentai",
   "exe": {
-    "url": "https://github.com/poteletubbie2245games-droid/kirox-modpacks/releases/download/launcher-v1.7.5/KiroxStudio.exe",
-    "sha256": "e34fb201a1cf83d86fd7b8c07ee01a30dc816ff488bc46d69ceca5df66920632",
-    "size": 20796181
+    "url": "https://github.com/poteletubbie2245games-droid/kirox-modpacks/releases/download/launcher-v1.7.6/KiroxStudio.exe",
+    "sha256": "e1357f8aee2883684892597e6be06e21fd8a007d5b3e602251984b021fc75d11",
+    "size": 20797598
   },
   "py": {
-    "url": "https://github.com/poteletubbie2245games-droid/kirox-modpacks/releases/download/launcher-v1.7.5/launcher_rojo.py",
-    "sha256": "980acc56c52496fb7116aaec7aa8d21e865b6257d2b048ad0c5cb9fa3cae6d26",
-    "size": 3269840
+    "url": "https://github.com/poteletubbie2245games-droid/kirox-modpacks/releases/download/launcher-v1.7.6/launcher_rojo.py",
+    "sha256": "268701608f776e501e46612d25a39c353ca26d2cda81415150d095816bd7851b",
+    "size": 3270380
   }
 }
