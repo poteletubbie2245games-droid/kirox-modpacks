@@ -1,3 +1,11 @@
 {
-  "anuncios": []
+  "anuncios": [
+    {
+      "id": "e360dbb96de5",
+      "autor": "ElKiroxMC",
+      "color": "#e11d2e",
+      "mensaje": "Chicos los odio a todos",
+      "ts": 1797425688
+    }
+  ]
 }
