@@ -1,11 +1,3 @@
 {
-  "anuncios": [
-    {
-      "id": "dac328fa8915",
-      "autor": "Kod",
-      "color": "#e11d2e",
-      "mensaje": "Chau",
-      "ts": 1797509306
-    }
-  ]
+  "anuncios": []
 }
