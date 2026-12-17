@@ -1,14 +1,14 @@
 {
-  "version": "1.7.6.1",
-  "notes": "ddasdasdasdas",
+  "version": "1.7.7",
+  "notes": "Un chingo de cosas",
   "exe": {
-    "url": "https://github.com/poteletubbie2245games-droid/kirox-modpacks/releases/download/launcher-v1.7.6.1/KiroxStudio.exe",
-    "sha256": "fb13b26652604c51b690a593aff958b0286c51a1c34924d0dd3e8f8270b5c9f6",
-    "size": 20795993
+    "url": "https://github.com/poteletubbie2245games-droid/kirox-modpacks/releases/download/launcher-v1.7.7/KiroxStudio.exe",
+    "sha256": "3c487d35ac165be9b24b12bc161c898cfa1fc8ed73bdbc4d15a02e56004064a4",
+    "size": 20836703
   },
   "py": {
-    "url": "https://github.com/poteletubbie2245games-droid/kirox-modpacks/releases/download/launcher-v1.7.6.1/launcher_rojo.py",
-    "sha256": "eda39d5c4bf96cac6ec9438de9465d34cd6d7e9d957fca3e84c30a2a45fd5d32",
-    "size": 3270382
+    "url": "https://github.com/poteletubbie2245games-droid/kirox-modpacks/releases/download/launcher-v1.7.7/launcher_rojo.py",
+    "sha256": "f8218b605dc75bfdb79b16980d53e35d467fbec4b7de5d5537c45ef838f9d456",
+    "size": 3340069
   }
 }
