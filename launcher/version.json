@@ -1,14 +1,14 @@
 {
-  "version": "1.7.7",
-  "notes": "Un chingo de cosas",
+  "version": "1.8",
+  "notes": "Juegos nuevos como el DOOM, la cocina y el flapy bird, mejoras en calidad estetica y optimizacion y hentai",
   "exe": {
-    "url": "https://github.com/poteletubbie2245games-droid/kirox-modpacks/releases/download/launcher-v1.7.7/KiroxStudio.exe",
-    "sha256": "3c487d35ac165be9b24b12bc161c898cfa1fc8ed73bdbc4d15a02e56004064a4",
-    "size": 20836703
+    "url": "https://github.com/poteletubbie2245games-droid/kirox-modpacks/releases/download/launcher-v1.8/KiroxStudio.exe",
+    "sha256": "3aa98b368cb6e56e5000f289d36b05157453a460a1e00a84934f82f169c108e7",
+    "size": 20934711
   },
   "py": {
-    "url": "https://github.com/poteletubbie2245games-droid/kirox-modpacks/releases/download/launcher-v1.7.7/launcher_rojo.py",
-    "sha256": "f8218b605dc75bfdb79b16980d53e35d467fbec4b7de5d5537c45ef838f9d456",
-    "size": 3340069
+    "url": "https://github.com/poteletubbie2245games-droid/kirox-modpacks/releases/download/launcher-v1.8/launcher_rojo.py",
+    "sha256": "6caf17730d2ec3e3615e674cd10483696b8ed220eca149747b85e80f2f3d140c",
+    "size": 3490170
   }
 }
