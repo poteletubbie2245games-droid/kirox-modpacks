@@ -1,14 +1,14 @@
 {
-  "version": "1.8.1",
-  "notes": "Tycoon Youtuber",
+  "version": "1.8.2",
+  "notes": "Seguridad, Actualizaciones en Youtuber tycoon y Hentai de burro",
   "exe": {
-    "url": "https://github.com/poteletubbie2245games-droid/kirox-modpacks/releases/download/launcher-v1.8.1/KiroxStudio.exe",
-    "sha256": "28974254d690b81f22c0692e3417da1e4a0982fd7ba86ca9a02230d7cbc53350",
-    "size": 27616153
+    "url": "https://github.com/poteletubbie2245games-droid/kirox-modpacks/releases/download/launcher-v1.8.2/KiroxStudio.exe",
+    "sha256": "6ceba91454be823a2695b1e86e946e6bd7ce20389d8cebeef65412a7a5f2b9a7",
+    "size": 28151499
   },
   "py": {
-    "url": "https://github.com/poteletubbie2245games-droid/kirox-modpacks/releases/download/launcher-v1.8.1/launcher_rojo.py",
-    "sha256": "29eb2c0014bb278864e175b964ba39fad894a6932b17bd1659b771ae3f108d9e",
-    "size": 4033524
+    "url": "https://github.com/poteletubbie2245games-droid/kirox-modpacks/releases/download/launcher-v1.8.2/launcher_rojo.py",
+    "sha256": "d71176f7f0f21fdee7a2300a15c34594f3402a481718da16f2f903de5b752d82",
+    "size": 4737395
   }
 }
