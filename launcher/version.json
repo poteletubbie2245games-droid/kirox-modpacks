@@ -1,14 +1,14 @@
 {
-  "version": "1.8",
-  "notes": "Juegos nuevos como el DOOM, la cocina y el flapy bird, mejoras en calidad estetica y optimizacion y hentai",
+  "version": "1.8.1",
+  "notes": "Tycoon Youtuber",
   "exe": {
-    "url": "https://github.com/poteletubbie2245games-droid/kirox-modpacks/releases/download/launcher-v1.8/KiroxStudio.exe",
-    "sha256": "3aa98b368cb6e56e5000f289d36b05157453a460a1e00a84934f82f169c108e7",
-    "size": 20934711
+    "url": "https://github.com/poteletubbie2245games-droid/kirox-modpacks/releases/download/launcher-v1.8.1/KiroxStudio.exe",
+    "sha256": "28974254d690b81f22c0692e3417da1e4a0982fd7ba86ca9a02230d7cbc53350",
+    "size": 27616153
   },
   "py": {
-    "url": "https://github.com/poteletubbie2245games-droid/kirox-modpacks/releases/download/launcher-v1.8/launcher_rojo.py",
-    "sha256": "6caf17730d2ec3e3615e674cd10483696b8ed220eca149747b85e80f2f3d140c",
-    "size": 3490170
+    "url": "https://github.com/poteletubbie2245games-droid/kirox-modpacks/releases/download/launcher-v1.8.1/launcher_rojo.py",
+    "sha256": "29eb2c0014bb278864e175b964ba39fad894a6932b17bd1659b771ae3f108d9e",
+    "size": 4033524
   }
 }
