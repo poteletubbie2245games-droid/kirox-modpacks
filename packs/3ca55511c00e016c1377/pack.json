@@ -1,0 +1,15 @@
+{
+  "name": "MC Extremo",
+  "icon": "855cebebdf1cc4872c3e7256c3b819bc20edca694616975bdf0a40239029e98e",
+  "version": 1,
+  "mc": "1.21.1",
+  "loader": "fabric",
+  "loader_version": "0.20.1",
+  "mrpack": "modpack-v1.mrpack",
+  "mrpack_sha256": "94baf4330dc7b75d0b31d8e376cbb4ec53844562fe210bdecbadd61a20c2c70a",
+  "mrpack_size": 820632,
+  "soft": [
+    "options.txt",
+    "servers.dat"
+  ]
+}
